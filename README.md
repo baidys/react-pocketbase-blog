@@ -2,6 +2,7 @@
 
 A lightweight, modern blog application built with React frontend and PocketBase backend for effortless content management. This project demonstrates a clean, minimalist approach to building a blog with responsive design.
 
+
 > ⚠️ **Important Notice**: This project was created as a learning exercise to practice React and TypeScript. While functional, some implementations may not follow production-best practices. Please review the code carefully and understand the architecture before using in production environments.
 
 ## 🌟 Features
@@ -96,8 +97,16 @@ The app will be available at http://localhost:5173/
 ### App
 The main blog interface showcasing the clean, responsive design with article cards.
 
+![firstImage](https://raw.githubusercontent.com/baidys/react-pocketbase-blog/refs/heads/main/repoImages/1.png)
+
+![secondImage](https://raw.githubusercontent.com/baidys/react-pocketbase-blog/refs/heads/main/repoImages/2.png)
+
+![thirdImage](https://raw.githubusercontent.com/baidys/react-pocketbase-blog/refs/heads/main/repoImages/3.png)
+
 ### PocketBase Admin
 The backend administrative interface for content management.
+
+![fourthImage](https://raw.githubusercontent.com/baidys/react-pocketbase-blog/refs/heads/main/repoImages/4.png)
 
 ## 🔧 Customisation
 
@@ -151,9 +160,9 @@ Based on the Vite + React + TypeScript template, here's the project organization
 ### Frontend Deployment
 
 1. Build the React app:
-
-       npm run build
-
+```
+npm run build
+```
 2. Deploy the `dist` folder to your favorite hosting provider
 
 ### Backend Deployment
